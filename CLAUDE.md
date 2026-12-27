@@ -12,14 +12,12 @@ follow its standards, and contribute reusable learnings back there. Never code: 
 code.
 
 ## Start every session here
-1. Read [`ROADMAP.md`](ROADMAP.md) (stage, headline numbers, estimates) and
-   [`docs/gaps.md`](docs/gaps.md) (the ranked work list). Unless the user gives you a task, pick
-   work from the top of `docs/gaps.md`.
-2. Read `plan/STATUS.md` and `plan/execution-plan.md` (local, gitignored) if present; behaviour
-   reference notes are in `plan/figma/*.md`.
-3. Orient → plan → implement + test → verify (screenshot) → record (ROADMAP, devlog) → commit.
+1. Read the approved project plan in [CFA4-Plans](https://github.com/ubuntuokos/CFA4-Plans/blob/main/README.md) and
+   [`docs/gaps.md`](docs/gaps.md) (the ranked work list). The [roadmap snapshot](https://github.com/ubuntuokos/CFA4-Plans/blob/main/archive/source-documents/CFA4_figcraft/ROADMAP.md) is historical.
+2. Read the approved project plan in [CFA4-Plans](https://github.com/ubuntuokos/CFA4-Plans/blob/main/README.md).
+3. Orient, plan, implement and test, verify, then propose a plan update in CFA4-Plans.
 
-`plan/` is gitignored (local only).
+Project plans and development records belong in CFA4-Plans.
 
 ## Non-negotiables
 
@@ -106,11 +104,13 @@ to `main`.
   write manifests atomically, delete your target dir when done (disk is limited).
 
 ## Roadmap
-Progress docs follow craftrules `standards/progress-docs.md`: [`ROADMAP.md`](ROADMAP.md) (one-page
+Progress docs follow craftrules `standards/progress-docs.md`: [`ROADMAP.md`](https://github.com/ubuntuokos/CFA4-Plans/blob/main/archive/source-documents/CFA4_figcraft/ROADMAP.md) (one-page
 summary and stage), [`docs/target-app-parity.md`](docs/target-app-parity.md) (the authoritative
-assessment), [`docs/gaps.md`](docs/gaps.md) (ranked work list), [`docs/roadmap.md`](docs/roadmap.md)
+assessment), [`docs/gaps.md`](docs/gaps.md) (ranked work list), [`docs/roadmap.md`](https://github.com/ubuntuokos/CFA4-Plans/blob/main/archive/source-documents/CFA4_figcraft/docs/roadmap.md)
 (milestones), [`docs/architecture.md`](docs/architecture.md), the per-area `docs/*-parity.md` files
 and the generated [`docs/parity-checklist.md`](docs/parity-checklist.md) (`cargo xtask parity`).
+The linked roadmap snapshots are historical. Propose updates to the approved project plan in
+[CFA4-Plans](https://github.com/ubuntuokos/CFA4-Plans/blob/main/README.md) under R1.14a.
 When a task lands, update the affected rows and the status line and revision history in the same
 commit. Grade by behaviour against the incumbent, not by whether a menu item exists; err low.
 
